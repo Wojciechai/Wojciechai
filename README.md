@@ -1,5 +1,7 @@
 # Cześć, jestem Wojtek 👋
 
+**[📄 CV Wojciecha Żydka (PDF)](https://github.com/Wojciechai/Wojciechai/blob/main/CV_Wojciech_Zydek.pdf)**
+
 Szukam pracy w **wsparciu IT, testowaniu AI lub automatyzacji**. Mogę zacząć od zaraz, w pełni zdalnie z Polski.
 
 Na praktykach w Idea Center naprawiałem komputery i pomagałem klientom przez AnyDesk. W projektach lubię sprawdzać, co się stanie, gdy użytkownik zrobi coś nieoczekiwanego.
